@@ -1,0 +1,13 @@
+---
+title: "Manuscript"
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(targets)
+```
+
+### Section Header
+
+This page is still under development.

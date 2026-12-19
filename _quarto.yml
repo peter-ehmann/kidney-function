@@ -1,0 +1,56 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "The Effects of Salt and Water Loading on Kidney Function"
+
+  navbar:
+    pinned: true
+
+    left:
+      - text: Abstract
+        href: index.qmd
+      - text: Statistical Analysis
+        href: analysis/index.qmd
+      - text: Dataset
+        href: data/index.qmd
+      - text: Manuscript
+        href: manuscript/index.qmd
+    
+    right:
+      - icon: journal-medical
+        href: https://www.doi.org/10.11648/j.aap.20190402.11
+        aria-label: PubMed Publications
+      - icon: github
+        aria-label: GitHub
+        href: https://github.com/peter-ehmann/kidney-function
+        rel: me
+
+format:  
+  html:
+    toc: true
+    toc-location: left
+    toc-expand: true
+    toc-depth: 3
+    number-sections: false
+    code-fold: false
+    theme: zephyr
+    grid:
+      sidebar-width: 200px
+      body-width: 1300px
+      margin-width: 200px
+      gutter-width: 1.5rem
+    code-links:
+      - repo
+
+title-block-banner: false
+
+execute: 
+  echo: false
+  message: false
+  warning: false
+  output: asis
+
+editor: source
+        
