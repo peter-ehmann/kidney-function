@@ -25,9 +25,5 @@ list(
   tar_target(
     name = show_dataset_,
     command = show_dataset(dataset_)
-  ),
-  tar_quarto(
-    name = quarto_report_,
-    path = "."
   )
 )

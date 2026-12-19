@@ -11,7 +11,7 @@ library(targets)
 ::: {.text-center}
 
 ```{r}
-tar_read(show_dataset_)[[1]]
+tar_read(show_dataset_, store = "../_targets")[[1]]
 ```
 
 :::
@@ -19,5 +19,5 @@ tar_read(show_dataset_)[[1]]
 <br>
 
 ```{r}
-tar_read(show_dataset_)[[2]]
+tar_read(show_dataset_, store = "../_targets")[[2]]
 ```
