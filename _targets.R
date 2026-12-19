@@ -17,6 +17,15 @@ tar_source()
 
 # Replace the target list below with your own:
 list(
+  tar_target(
+    name = dataset_,
+    command = "data/S2019_Renal_Data.csv",
+    format = "file"
+  ),
+  tar_target(
+    name = show_dataset_,
+    command = show_dataset(dataset_)
+  ),
   tar_quarto(
     name = quarto_report_,
     path = "."

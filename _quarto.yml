@@ -52,5 +52,7 @@ execute:
   warning: false
   output: asis
 
+execute-dir: project
+
 editor: source
         
